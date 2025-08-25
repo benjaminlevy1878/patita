@@ -9,6 +9,14 @@ const MainMenu = () => {
     navigate('/game');
   };
 
+  const viewHighScores = () => {
+    navigate('/high-scores');
+  };
+
+  const openOptions = () => {
+    navigate('/options');
+  };
+
   return (
     <div className="min-h-screen bg-gradient-to-b from-blue-400 via-blue-500 to-blue-600 flex flex-col items-center justify-center relative overflow-hidden">
       {/* Animated clouds background */}
@@ -28,17 +36,23 @@ const MainMenu = () => {
           <h2 className="text-6xl font-bold text-yellow-300 -mt-4 tracking-wider transform -rotate-1 drop-shadow-lg">
             BROS
           </h2>
+          <p className="text-white text-lg mt-4 opacity-90">The One-Legged Hero's Adventure!</p>
         </div>
 
         {/* Character preview */}
         <div className="mb-8">
-          <div className="inline-block bg-green-400 rounded-lg p-4 shadow-lg transform hover:scale-105 transition-transform">
-            <div className="character-preview w-16 h-20 mx-auto">
-              {/* Simple character representation */}
-              <div className="bg-red-500 w-12 h-8 rounded-full mx-auto mb-1"></div>
-              <div className="bg-blue-600 w-8 h-6 rounded mx-auto mb-1"></div>
-              <div className="bg-yellow-600 w-4 h-4 rounded-full ml-6"></div>
+          <div className="inline-block bg-green-400 rounded-lg p-6 shadow-xl transform hover:scale-105 transition-transform">
+            <div className="character-preview w-20 h-24 mx-auto">
+              {/* Enhanced character representation */}
+              <div className="bg-red-500 w-16 h-10 rounded-full mx-auto mb-1 relative">
+                <div className="bg-blue-600 w-4 h-2 rounded absolute top-1 left-6"></div>
+              </div>
+              <div className="bg-blue-600 w-10 h-8 rounded mx-auto mb-1"></div>
+              <div className="bg-yellow-600 w-6 h-6 rounded-full ml-7 relative">
+                <div className="bg-brown-600 w-3 h-2 absolute bottom-0 left-1/2 transform -translate-x-1/2"></div>
+              </div>
             </div>
+            <p className="text-sm mt-2 text-gray-700 font-semibold">Meet Patita!</p>
           </div>
         </div>
 
@@ -48,21 +62,23 @@ const MainMenu = () => {
             onClick={startGame}
             className="bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 text-2xl rounded-lg shadow-lg transform hover:scale-105 transition-all"
           >
-            START GAME
+            ▶️ START GAME
           </Button>
           
           <div className="flex gap-4 justify-center">
             <Button 
+              onClick={openOptions}
               variant="secondary"
               className="bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-2 px-6 rounded-lg shadow-lg"
             >
-              OPTIONS
+              ⚙️ OPTIONS
             </Button>
             <Button 
+              onClick={viewHighScores}
               variant="secondary"
               className="bg-purple-500 hover:bg-purple-600 text-white font-bold py-2 px-6 rounded-lg shadow-lg"
             >
-              HIGH SCORES
+              🏆 HIGH SCORES
             </Button>
           </div>
         </div>
@@ -74,6 +90,12 @@ const MainMenu = () => {
           <p className="mb-2">🔥 X/Z for fireballs</p>
           <p className="mb-2">📦 C to pick up & throw enemies</p>
           <p>💎 Defeat all enemies and collect coins!</p>
+        </div>
+
+        {/* Version info */}
+        <div className="mt-8 text-white text-sm opacity-60">
+          <p>Patita Bros v1.0 - A Mario Bros 2 Clone</p>
+          <p>Made with ❤️ for accessibility and fun!</p>
         </div>
       </div>
 
