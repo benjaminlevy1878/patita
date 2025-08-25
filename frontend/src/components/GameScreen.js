@@ -130,9 +130,17 @@ const GameScreen = () => {
           )}
         </div>
 
-        {/* Controls reminder */}
-        <div className="mt-4 text-center text-white">
-          <p className="text-sm">🎮 Arrow Keys: Move • Space: Jump • P: Pause</p>
+        {/* Enhanced Controls reminder */}
+        <div className="mt-4 text-center text-white bg-black bg-opacity-50 rounded-lg p-3">
+          <p className="text-sm mb-1">🎮 <strong>Controls:</strong></p>
+          <div className="grid grid-cols-2 gap-2 text-xs">
+            <div>Arrow Keys: Move</div>
+            <div>Space: Jump</div>
+            <div>X/Z: Fireball (Fire Power)</div>
+            <div>C: Pick Up/Throw</div>
+            <div>P: Pause Game</div>
+            <div>Defeat all enemies & collect coins!</div>
+          </div>
         </div>
       </div>
     </div>
