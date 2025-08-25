@@ -71,7 +71,9 @@ const MainMenu = () => {
         <div className="mt-8 text-white text-lg">
           <p className="mb-2">🎮 Use ARROW KEYS to move</p>
           <p className="mb-2">🚀 SPACEBAR to jump</p>
-          <p>💎 Collect coins and defeat enemies!</p>
+          <p className="mb-2">🔥 X/Z for fireballs</p>
+          <p className="mb-2">📦 C to pick up & throw enemies</p>
+          <p>💎 Defeat all enemies and collect coins!</p>
         </div>
       </div>
 
